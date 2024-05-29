@@ -2,7 +2,7 @@ Para iniciar a implementação, precisamos da ISO do Ubuntu Server 24.04 LTS, a 
 
 ![Captura de tela de 2024-05-29 10-45-26](https://github.com/laillagaleno/linux-server-tutorial/assets/82004991/52b5dda3-5b41-4996-82bf-b6e6178f9ea9)
 
-# CONFIGURAÇÃO DA MAQUINA VIRTUAL
+## CONFIGURAÇÃO DA MAQUINA VIRTUAL
 Vamos criar nossa VM, clicando no botão 'NOVO'
 ![Captura de tela de 2024-05-29 10-46-02](https://github.com/laillagaleno/linux-server-tutorial/assets/82004991/bc1ead01-7804-4a9a-b5e5-f56672d3f5ee)
 
@@ -21,7 +21,7 @@ Agora devemos escolher o tamanho do disco disponível para a máquina virtual. A
 Por fim, temos um resumo de como nossa configuração ficou, de uma conferida e depois clique em "FINALIZAR" 
 ![Captura de tela de 2024-05-29 10-52-51](https://github.com/laillagaleno/linux-server-tutorial/assets/82004991/d4018bc1-008a-44dc-80c0-ae0a736aceb4)
 
-# INSTALAÇÃO DO UBUNTU SERVER
+## INSTALAÇÃO DO UBUNTU SERVER
 Após aguardar o carregamento do processo de inicialização irá aparecer um janela para selecionar o idioma, localize a opção que deseja e clique na tecla "ENTER". Como esse tutorial esta em português, selecionei ele mesmo. 
 ![Captura de tela de 2024-05-29 10-54-52](https://github.com/laillagaleno/linux-server-tutorial/assets/82004991/b11b4d99-39ec-4a3b-b781-bcc594893919)
 
@@ -46,7 +46,7 @@ Ao final será exibido um resumo de todas as configurações que selecionamos no
 Irá aparecer um aviso, mas é só selecionar continue e processo de instalação vai iniciar
 ![Captura de tela de 2024-05-29 11-06-58](https://github.com/laillagaleno/linux-server-tutorial/assets/82004991/3cf764b1-7613-4290-bdfc-8ede089e783d)
 
-#CRIANDO PERFIL DE ROOT DO SERVIDOR
+## CRIANDO PERFIL DE ROOT DO SERVIDOR
 Preencha as informações e não as esqueça, você ira precisar delas para acessar no servidor
 ![Captura de tela de 2024-05-29 11-08-30](https://github.com/laillagaleno/linux-server-tutorial/assets/82004991/ad32c0a2-456b-470a-b8d2-7536b71bc459)
 
